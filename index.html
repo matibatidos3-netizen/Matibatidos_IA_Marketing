@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#294b38">
+  <meta name="description" content="Centro de marketing inteligente de Matibatidos.">
+  <title>Matibatidos AI | Marketing Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">M</div>
+        <div><strong>MATIBATIDOS</strong><span>AI MARKETING STUDIO</span></div>
+      </div>
+      <div class="workspace-label">ESPACIO DE TRABAJO</div>
+      <nav class="nav-list" aria-label="Navegación principal">
+        <button class="nav-item active" data-page="dashboard"><span>◫</span> Panel principal</button>
+        <button class="nav-item" data-page="calendar"><span>▦</span> Calendario</button>
+        <button class="nav-item" data-page="campaigns"><span>◈</span> Campañas</button>
+        <button class="nav-item" data-page="scripts"><span>✎</span> Guiones</button>
+        <button class="nav-item" data-page="videos"><span>▷</span> Estudio de vídeos</button>
+        <button class="nav-item" data-page="library"><span>▧</span> Biblioteca multimedia</button>
+        <button class="nav-item" data-page="approvals"><span>✓</span> Aprobaciones <b class="nav-count" id="approvalCount">0</b></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="agents-mini">
+          <div class="mini-heading">TU EQUIPO IA <span class="dot"></span></div>
+          <div class="agent-mini"><span class="agent-icon">M</span><div><b>Marketing Manager</b><small>Diseño de campañas</small></div><i class="status-dot"></i></div>
+          <div class="agent-mini"><span class="agent-icon">S</span><div><b>Script Writer</b><small>Guiones creativos</small></div><i class="status-dot"></i></div>
+          <div class="agent-mini"><span class="agent-icon">V</span><div><b>Video Creator</b><small>Producción audiovisual</small></div><i class="status-dot"></i></div>
+        </div>
+        <div class="sidebar-note">FASE 1 · PANEL DE DISEÑO<br><span>Agentes aún no conectados</span></div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+        <div class="breadcrumb">Matibatidos <span>/</span> <b id="crumb">Panel principal</b></div>
+        <div class="top-actions"><span class="connection"><i></i> Modo local</span><button class="avatar" title="Propietario">MD</button></div>
+      </header>
+
+      <div class="page-wrap">
+        <section class="page active" id="page-dashboard">
+          <div class="welcome-row">
+            <div><div class="eyebrow">CENTRO DE MARKETING</div><h1>Hola, bienvenido 👋</h1><p class="muted">Tu espacio para planificar, crear y organizar la publicidad de Matibatidos.</p></div>
+            <button class="primary-btn" data-goto="campaigns">＋ Nueva campaña</button>
+          </div>
+          <div class="hero-card">
+            <div class="hero-copy"><span class="hero-tag">MARKETING CON INTELIGENCIA</span><h2>Cuidarte también<br><em>sabe rico.</em></h2><p>Construyamos contenido que conecte con las personas y haga crecer Matibatidos.</p><button class="light-btn" data-goto="calendar">Ver calendario semanal <span>→</span></button></div>
+            <div class="hero-art" aria-hidden="true"><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="glass"><div class="smoothie"></div><div class="straw"></div><div class="fruit fruit-a"></div><div class="fruit fruit-b"></div></div><span class="art-leaf">✦</span></div>
+          </div>
+          <div class="section-heading"><div><div class="eyebrow">RESUMEN</div><h2>Tu estudio creativo</h2></div><span class="date-chip" id="todayLabel"></span></div>
+          <div class="stats-grid">
+            <article class="stat-card"><div class="stat-top"><span>Campañas creadas</span><span class="stat-icon">◈</span></div><strong id="statCampaigns">0</strong><small>En tu espacio de trabajo</small></article>
+            <article class="stat-card"><div class="stat-top"><span>Guiones guardados</span><span class="stat-icon">✎</span></div><strong id="statScripts">0</strong><small>Ideas listas para desarrollar</small></article>
+            <article class="stat-card"><div class="stat-top"><span>Vídeos registrados</span><span class="stat-icon">▷</span></div><strong id="statVideos">0</strong><small>Producciones en seguimiento</small></article>
+            <article class="stat-card"><div class="stat-top"><span>Por aprobar</span><span class="stat-icon">✓</span></div><strong id="statApprovals">0</strong><small>Requieren tu revisión</small></article>
+          </div>
+          <div class="content-grid">
+            <article class="panel-card"><div class="panel-heading"><div><h3>Próximas publicaciones</h3><p>Vista previa de tu calendario editorial</p></div><button class="text-btn" data-goto="calendar">Ver calendario →</button></div><div id="upcomingList" class="upcoming-list"></div></article>
+            <article class="panel-card agent-panel"><div class="panel-heading"><div><h3>Equipo creativo</h3><p>Agentes previstos para el proyecto</p></div><span class="soft-pill">3 agentes</span></div><div class="agent-card-row"><span class="agent-large">M</span><div><b>Marketing Manager</b><small>Planificación de campañas</small></div><span class="state-pill">Por conectar</span></div><div class="agent-card-row"><span class="agent-large">S</span><div><b>Script Writer</b><small>Desarrollo de guiones</small></div><span class="state-pill">Por conectar</span></div><div class="agent-card-row"><span class="agent-large">V</span><div><b>Video Creator</b><small>Producción de vídeos IA</small></div><span class="state-pill">Por conectar</span></div><div class="notice">Esta fase prepara el espacio de trabajo. La conexión real de los agentes se realizará en las siguientes fases.</div></article>
+          </div>
+          <div class="tip-banner"><span class="tip-icon">✦</span><div><b>Una marca, muchas historias.</b><p>Usa contenido natural, cercano y visualmente atractivo para comunicar lo que hace especial a Matibatidos.</p></div></div>
+        </section>
+
+        <section class="page" id="page-calendar">
+          <div class="page-title-row"><div><div class="eyebrow">PLANIFICACIÓN EDITORIAL</div><h1>Calendario semanal</h1><p class="muted">Organiza las ideas y formatos de contenido de Matibatidos.</p></div><button class="primary-btn" id="addCalendarBtn">＋ Añadir publicación</button></div>
+          <div class="calendar-toolbar"><div><b>Semana de contenido</b><small>Plan de ejemplo editable</small></div><span class="soft-pill">7 días · 7 ideas</span></div>
+          <div class="week-grid" id="weekGrid"></div>
+          <div class="notice">Este calendario es una propuesta inicial. Las publicaciones no se programan ni se publican automáticamente desde esta versión.</div>
+        </section>
+
+        <section class="page" id="page-campaigns">
+          <div class="page-title-row"><div><div class="eyebrow">ESTRATEGIA COMERCIAL</div><h1>Campañas</h1><p class="muted">Guarda objetivos, públicos y conceptos publicitarios.</p></div><button class="primary-btn" id="newCampaignBtn">＋ Crear campaña</button></div>
+          <div class="filter-row"><span class="soft-pill">Todas las campañas</span><span class="muted small" id="campaignTotal">0 campañas</span></div>
+          <div class="campaign-grid" id="campaignGrid"></div>
+        </section>
+
+        <section class="page" id="page-scripts">
+          <div class="page-title-row"><div><div class="eyebrow">ESCRITURA CREATIVA</div><h1>Biblioteca de guiones</h1><p class="muted">Ideas, escenas y mensajes para vídeos publicitarios.</p></div><button class="primary-btn" id="newScriptBtn">＋ Nuevo guion</button></div>
+          <div id="scriptList" class="script-list"></div>
+        </section>
+
+        <section class="page" id="page-videos">
+          <div class="page-title-row"><div><div class="eyebrow">PRODUCCIÓN AUDIOVISUAL</div><h1>Estudio de vídeos</h1><p class="muted">Organiza las producciones y revisa su estado.</p></div><button class="primary-btn" id="newVideoBtn">＋ Registrar vídeo</button></div>
+          <div class="video-intro"><div class="video-symbol">▷</div><div><h3>Tu próximo anuncio comienza aquí</h3><p>En la siguiente fase conectaremos un proveedor de generación de vídeo con IA. Por ahora puedes registrar ideas y llevar control de producción.</p></div></div>
+          <div class="video-grid" id="videoGrid"></div>
+        </section>
+
+        <section class="page" id="page-library">
+          <div class="page-title-row"><div><div class="eyebrow">IDENTIDAD DE MARCA</div><h1>Biblioteca multimedia</h1><p class="muted">Reúne los recursos que usarán tus futuras campañas.</p></div><label class="primary-btn upload-btn">＋ Añadir archivo<input type="file" id="fileInput" accept="image/*,video/*" multiple hidden></label></div>
+          <div class="brand-guide"><div class="eyebrow">GUÍA VISUAL MATIBATIDOS</div><h3>Natural, fresco y cercano.</h3><p>Una comunicación minimalista y elegante, con un toque juvenil y auténtico.</p><div class="swatches"><div><i style="background:#294b38"></i><span>Verde principal<br>#294B38</span></div><div><i style="background:#b7c9a8"></i><span>Verde suave<br>#B7C9A8</span></div><div><i style="background:#f5f1e8"></i><span>Marfil<br>#F5F1E8</span></div><div><i style="background:#ffffff;border:1px solid #ddd"></i><span>Blanco<br>#FFFFFF</span></div></div></div>
+          <div class="library-heading"><h3>Archivos del proyecto</h3><span class="muted small">Los archivos añadidos se guardan en este navegador.</span></div><div id="libraryGrid" class="library-grid"></div>
+        </section>
+
+        <section class="page" id="page-approvals">
+          <div class="page-title-row"><div><div class="eyebrow">CONTROL DEL PROPIETARIO</div><h1>Aprobaciones</h1><p class="muted">Revisa y decide qué contenido está listo para avanzar.</p></div></div>
+          <div class="approval-intro"><span>✓</span><div><b>Tú tienes la última palabra.</b><p>En esta versión puedes registrar elementos de demostración. Las aprobaciones reales se conectarán a los agentes en fases posteriores.</p></div></div>
+          <div id="approvalList" class="approval-list"></div>
+        </section>
+      </div>
+      <footer>MATIBATIDOS AI MARKETING STUDIO <span>·</span> FASE 1 <span>·</span> Panel local de demostración</footer>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head"><div><div class="eyebrow">ESPACIO DE TRABAJO</div><h2 id="modalTitle">Nuevo elemento</h2></div><button class="icon-btn" id="closeModal" aria-label="Cerrar">×</button></div>
+      <form id="itemForm"><div id="modalFields"></div><div class="modal-actions"><button type="button" class="secondary-btn" id="cancelModal">Cancelar</button><button type="submit" class="primary-btn">Guardar</button></div></form>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
