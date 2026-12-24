@@ -23,6 +23,7 @@
         <button class="nav-item active" data-page="dashboard"><span>◫</span> Panel principal</button>
         <button class="nav-item" data-page="calendar"><span>▦</span> Calendario</button>
         <button class="nav-item" data-page="campaigns"><span>◈</span> Campañas</button>
+        <button class="nav-item" data-page="marketing"><span>✦</span> Marketing Manager IA</button>
         <button class="nav-item" data-page="scripts"><span>✎</span> Guiones</button>
         <button class="nav-item" data-page="videos"><span>▷</span> Estudio de vídeos</button>
         <button class="nav-item" data-page="library"><span>▧</span> Biblioteca multimedia</button>
@@ -75,6 +76,31 @@
           <div class="calendar-toolbar"><div><b>Semana de contenido</b><small>Plan de ejemplo editable</small></div><span class="soft-pill">7 días · 7 ideas</span></div>
           <div class="week-grid" id="weekGrid"></div>
           <div class="notice">Este calendario es una propuesta inicial. Las publicaciones no se programan ni se publican automáticamente desde esta versión.</div>
+        </section>
+
+        <section class="page" id="page-marketing">
+          <div class="page-title-row"><div><div class="eyebrow">AGENTE IA · FASE 2</div><h1>Marketing Manager</h1><p class="muted">Tu director de marketing: analiza el brief y prepara campañas y calendarios.</p></div><span class="soft-pill" id="aiConnectionBadge">Pendiente de conexión</span></div>
+          <div class="agent-welcome"><div class="agent-welcome-icon">✦</div><div><h3>Un estratega creativo para Matibatidos</h3><p>Genera propuestas de campañas, ideas de contenido y un calendario semanal. Todo queda como borrador para que tú lo revises y autorices.</p></div></div>
+          <div class="marketing-layout">
+            <article class="panel-card"><div class="panel-heading"><div><h3>Conectar el agente</h3><p>Introduce los datos configurados en Google Apps Script.</p></div></div>
+              <div class="field"><label for="gasUrl">URL de la aplicación web de Apps Script</label><input id="gasUrl" type="url" placeholder="https://script.google.com/macros/s/...../exec"></div>
+              <div class="field"><label for="agentToken">Código privado de acceso</label><input id="agentToken" type="password" placeholder="Código configurado en Script Properties"></div>
+              <div class="agent-connect-actions"><button class="primary-btn" id="saveAgentConfig">Guardar conexión en esta sesión</button><button class="secondary-btn" id="testAgentConnection">Probar conexión</button></div>
+              <p class="field-help">La clave de Gemini nunca se escribe aquí ni se guarda en GitHub. Se mantiene en las propiedades privadas de Apps Script.</p><div id="agentConnectionMessage" class="connection-message">Todavía no se ha probado la conexión.</div>
+            </article>
+            <article class="panel-card"><div class="panel-heading"><div><h3>Brief de campaña</h3><p>Cuéntale qué necesitas promocionar.</p></div></div>
+              <form id="marketingBriefForm"><div class="field"><label for="briefProduct">Producto o tema principal</label><input id="briefProduct" required placeholder="Ej. Fresa con banano"></div>
+                <div class="field"><label for="briefGoal">Objetivo comercial</label><select id="briefGoal"><option>Aumentar ventas</option><option>Dar a conocer un producto</option><option>Atraer nuevos clientes</option><option>Promocionar batidos con proteína</option><option>Fidelizar clientes</option><option>Fortalecer la marca</option></select></div>
+                <div class="field"><label for="briefAudience">Público objetivo</label><input id="briefAudience" placeholder="Ej. jóvenes, estudiantes y familias"></div>
+                <div class="field"><label for="briefOffer">Promoción o precio (opcional)</label><input id="briefOffer" placeholder="No inventaremos precios si lo dejas vacío"></div>
+                <div class="field"><label for="briefNotes">Indicaciones adicionales</label><textarea id="briefNotes" placeholder="Ideas, temporada, tono, restricciones..."></textarea></div>
+                <button class="primary-btn" id="generateMarketing" type="submit">✦ Generar estrategia y calendario</button></form>
+              <div class="field-help">La generación utiliza tu cuota de Gemini API. Revisa los límites y condiciones de tu cuenta.</div>
+            </article>
+          </div>
+          <div class="agent-results" id="marketingResults" hidden><div class="panel-heading"><div><div class="eyebrow">RESULTADO DEL AGENTE</div><h2 id="marketingResultTitle">Propuesta de campaña</h2></div><button class="primary-btn" id="saveMarketingResults">Guardar borradores</button></div>
+            <div id="marketingResultSummary" class="result-summary"></div><div class="result-columns"><article class="panel-card"><h3>Campañas propuestas</h3><div id="generatedCampaigns"></div></article><article class="panel-card"><h3>Calendario semanal</h3><div id="generatedCalendar"></div></article></div><p class="field-help">Todo resultado es un borrador. No se publica ni se envía a redes sociales automáticamente.</p>
+          </div>
         </section>
 
         <section class="page" id="page-campaigns">
