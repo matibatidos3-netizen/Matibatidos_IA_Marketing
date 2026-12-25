@@ -5,3 +5,39 @@
 /* Marketing Manager IA — Fase 2 */
 .agent-welcome{display:flex;align-items:center;gap:15px;background:#edf2e9;border-radius:13px;padding:18px;margin:4px 0 17px}.agent-welcome-icon{width:48px;height:48px;flex:none;border-radius:14px;background:#dce8d5;color:#416547;display:grid;place-items:center;font-size:25px}.agent-welcome h3{font-size:14px;margin:0 0 5px}.agent-welcome p{font-size:10px;line-height:1.6;color:#738075;margin:0}.marketing-layout{display:grid;grid-template-columns:.9fr 1.1fr;gap:14px;align-items:start}.marketing-layout .panel-card{padding:18px}.marketing-layout .field{margin:11px 0}.marketing-layout .field input,.marketing-layout .field textarea,.marketing-layout .field select{font-size:11px}.agent-connect-actions{display:flex;gap:8px;flex-wrap:wrap}.agent-connect-actions button{font-size:10px}.field-help{font-size:9px;line-height:1.6;color:#89938b;margin:10px 0 0}.connection-message{font-size:10px;padding:10px;border-radius:7px;background:#f4f5f2;color:#748076;margin-top:12px}.connection-message.success{background:#eaf3e8;color:#3d6944}.connection-message.error{background:#f8eeee;color:#9a5550}.agent-results{margin-top:20px}.agent-results .panel-heading{align-items:center}.agent-results h2{font-size:22px;margin:5px 0}.result-summary{background:#f0f3ed;border-radius:10px;padding:14px;font-size:11px;line-height:1.7;color:#4e5e50;margin-bottom:13px}.result-columns{display:grid;grid-template-columns:1fr 1fr;gap:13px}.result-columns h3{font-size:13px}.generated-item,.generated-day{padding:11px 0;border-top:1px solid #edf0ec}.generated-item b,.generated-day b{font-size:11px}.generated-item p,.generated-day p{font-size:10px;line-height:1.5;color:#77847a;margin:5px 0}.generated-item small,.generated-day small{font-size:9px;color:#8c968e}.generated-day span{float:right;font-size:8px;background:#edf2ea;color:#55735a;border-radius:20px;padding:4px 7px}
 @media(max-width:900px){.marketing-layout,.result-columns{grid-template-columns:1fr}}@media(max-width:720px){.agent-welcome{align-items:flex-start}.agent-connect-actions button{flex:1}.agent-results .panel-heading{align-items:flex-start;flex-direction:column}}
+
+/* Script Writer IA — estilos de generación y revisión */
+.script-writer-intro{display:flex;align-items:center;gap:15px;background:#edf2e9;border-radius:13px;padding:18px;margin:4px 0 17px}
+.script-writer-icon{width:48px;height:48px;flex:none;border-radius:14px;background:#dce8d5;color:#416547;display:grid;place-items:center;font-size:24px}
+.script-writer-intro h3{font-size:14px;margin:0 0 5px}
+.script-writer-intro p{font-size:10px;line-height:1.6;color:#738075;margin:0}
+.script-writer-layout{display:grid;grid-template-columns:.9fr 1.1fr;gap:14px;align-items:start}
+.script-writer-layout .panel-card{padding:18px;min-width:0}
+.script-writer-layout .field{margin:11px 0}
+.script-writer-layout .field input,.script-writer-layout .field textarea,.script-writer-layout .field select{font-size:11px}
+.script-writer-form-actions,.script-output-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}
+.script-writer-form-actions button,.script-output-actions button{font-size:10px}
+.script-generation-message,.script-save-message{font-size:10px;line-height:1.6;padding:10px;border-radius:7px;background:#f4f5f2;color:#748076;margin-top:12px}
+.script-generation-message.success,.script-save-message.success{background:#eaf3e8;color:#3d6944}
+.script-generation-message.error,.script-save-message.error{background:#f8eeee;color:#9a5550}
+.script-output{margin-top:18px}
+.script-output-header{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:15px}
+.script-output-header h2{font-size:22px;margin:5px 0}
+.script-output-meta{font-size:9px;color:#849087;line-height:1.6}
+.script-output-status{font-size:9px;background:#edf2ea;color:#55735a;padding:6px 9px;border-radius:20px;white-space:nowrap}
+.script-output-content{display:grid;gap:13px}
+.script-output-section{background:#fafbf9;border:1px solid #edf0ec;border-radius:10px;padding:13px}
+.script-output-section h3{font-size:12px;margin:0 0 8px;color:#385640}
+.script-output-section p{font-size:10px;line-height:1.7;color:#647166;margin:0;white-space:pre-wrap}
+.script-scene{padding:11px 0;border-top:1px solid #edf0ec}
+.script-scene:first-of-type{border-top:0;padding-top:0}
+.script-scene b{font-size:10px;color:#405d45}
+.script-scene p{margin:5px 0;font-size:10px;line-height:1.6;color:#68766b}
+.script-scene small{display:block;font-size:9px;color:#89948b;line-height:1.5;margin-top:4px}
+.script-hashtags{font-size:10px;line-height:1.8;color:#55735a;overflow-wrap:anywhere}
+.script-empty{border:1px dashed #dce4d9;border-radius:10px;padding:25px;text-align:center;color:#8a958c;font-size:10px;line-height:1.7}
+.script-list .script-card{min-width:0}
+.script-card-main{min-width:0;flex:1}
+.script-card-main h3,.script-card-main p{overflow-wrap:anywhere}
+@media(max-width:900px){.script-writer-layout{grid-template-columns:1fr}}
+@media(max-width:720px){.script-writer-intro{align-items:flex-start}.script-writer-layout .panel-card{padding:15px}.script-writer-form-actions button,.script-output-actions button{flex:1}.script-output-header{align-items:flex-start;flex-direction:column}.script-card{flex-wrap:wrap}.script-card .state-pill{display:inline-block;margin-left:0}}
